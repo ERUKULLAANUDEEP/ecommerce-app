@@ -1,0 +1,147 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 2999,
+      "isNew": true,
+      "stock": 12,
+      "image": "🎧",
+      "rating": 4.5,
+      "reviews": 120,
+      "specifications": {
+        "Brand": "AudioPro",
+        "Type": "Over-ear",
+        "Battery": "30 hours"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Running Shoes",
+      "category": "Footwear",
+      "price": 4599,
+      "isNew": false,
+      "stock": 8,
+      "image": "👟",
+      "rating": 4.2,
+      "reviews": 84,
+      "specifications": {
+        "Brand": "StridePro",
+        "Material": "Mesh + TPU",
+        "Sole": "Responsive foam",
+        "Weight": "280g per shoe"
+      }
+    },
+    {
+      "id": "3",
+      "title": "Leather Wallet",
+      "category": "Accessories",
+      "price": 899,
+      "isNew": false,
+      "stock": 20,
+      "image": "👜",
+      "rating": 4.0,
+      "reviews": 45,
+      "specifications": {
+        "Brand": "LuxeCraft",
+        "Material": "Genuine Leather",
+        "Dimensions": "11 x 9 cm"
+      }
+    },
+    {
+      "id": "4",
+      "title": "Yoga Mat",
+      "category": "Fitness",
+      "price": 1299,
+      "isNew": true,
+      "stock": 15,
+      "image": "🧘",
+      "rating": 4.8,
+      "reviews": 230,
+      "specifications": {
+        "Brand": "ZenFit",
+        "Material": "TPE",
+        "Thickness": "6mm"
+      }
+    },
+    {
+      "id": "5",
+      "title": "Coffee Maker",
+      "category": "Kitchen",
+      "price": 5499,
+      "isNew": false,
+      "stock": 6,
+      "image": "☕",
+      "rating": 4.6,
+      "reviews": 112,
+      "specifications": {
+        "Brand": "BrewMaster",
+        "Capacity": "1.5L",
+        "Power": "900W"
+      }
+    },
+    {
+      "id": "6",
+      "title": "Smart Watch",
+      "category": "Electronics",
+      "price": 8999,
+      "isNew": true,
+      "stock": 10,
+      "image": "⌚",
+      "rating": 4.7,
+      "reviews": 340,
+      "specifications": {
+        "Brand": "TechTime",
+        "Display": "1.4\" AMOLED",
+        "Battery": "7 days"
+      }
+    },
+    {
+      "id": "7",
+      "title": "Sunglasses",
+      "category": "Accessories",
+      "price": 1599,
+      "isNew": false,
+      "stock": 25,
+      "image": "🕶️",
+      "rating": 4.3,
+      "reviews": 67,
+      "specifications": {
+        "Brand": "SunShield",
+        "Protection": "UV400",
+        "Frame": "Acetate"
+      }
+    },
+    {
+      "id": "8",
+      "title": "Backpack",
+      "category": "Bags",
+      "price": 2199,
+      "isNew": false,
+      "stock": 18,
+      "image": "🎒",
+      "rating": 4.5,
+      "reviews": 150,
+      "specifications": {
+        "Brand": "PackMate",
+        "Capacity": "25L",
+        "Material": "Water-resistant nylon"
+      }
+    },
+    {
+      "id": "9",
+      "title": "chexj",
+      "category": "Electronics",
+      "price": 4,
+      "isNew": false,
+      "stock": 7,
+      "image": "📦",
+      "rating": 3.0,
+      "reviews": 1,
+      "specifications": {
+        "Brand": "Generic"
+      }
+    }
+  ]
+}
